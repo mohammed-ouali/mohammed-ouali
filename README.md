@@ -1,11 +1,10 @@
 # Mohammed Ouali
 
-Computer Science student who enjoys building software and figuring out how things work behind the scenes.
+Computer Science student with a strong interest in software engineering, backend systems, and the practical application of modern technologies.
 
-Most of my time goes into learning, experimenting, and building projects. I'm particularly interested in backend development and software engineering.
+My work focuses on learning, prototyping, and developing software projects with an emphasis on maintainable code, clear architecture, and dependable system design.
 
-### What I'm working with
-
+### Technical Skills
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,git" />
@@ -13,12 +12,13 @@ Most of my time goes into learning, experimenting, and building projects. I'm pa
   <img src="https://raw.githubusercontent.com/pydantic/pydantic/main/docs/logo-white.svg" height="48" alt="Pydantic" />
 </p>
 
+### Selected Projects
 
-### A few things I've built
+- **DzShopi** — E-commerce project focused on backend architecture and clean implementation.
+- **Notes** — Initial software project focused on backend development and API design.
 
-- **DzShopi** — An e-commerce project I'm building with a focus on backend architecture and clean implementation.
-- **Notes** — My first real project, where I explored backend development and API design.
+### Professional Profile
 
-### Find me elsewhere
-
-- [LinkedIn](https://www.linkedin.com/in/mohammed-ouali-35146a3a2/)
+<a href="https://www.linkedin.com/in/mohammed-ouali-35146a3a2/" target="_blank">
+  <img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" />
+</a>
