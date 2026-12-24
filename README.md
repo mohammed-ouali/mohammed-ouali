@@ -1,8 +1,8 @@
 # Mohammed Ouali
 
-Computer Science student with a strong interest in software engineering, backend systems, and the practical application of modern technologies.
+Computer Science student interested in software engineering, backend systems, and the development of practical applications.
 
-My work focuses on learning, prototyping, and developing software projects with an emphasis on maintainable code, clear architecture, and dependable system design.
+My work involves building software projects with a focus on maintainable code, clear architecture, and reliable system design.
 
 ### Technical Skills
 
@@ -14,8 +14,8 @@ My work focuses on learning, prototyping, and developing software projects with 
 
 ### Selected Projects
 
-- **DzShopi** — E-commerce project focused on backend architecture and clean implementation.
-- **Notes** — Initial software project focused on backend development and API design.
+- [**DzShopi**](https://github.com/mohammed-ouali/dzshopi) — Full-stack e-commerce platform for product discovery, shopping, and order management.
+- [**Notes**](https://github.com/mohammed-ouali/notes) — Python application for organizing notes through a backend-oriented API design.
 
 ### Professional Profile
 
